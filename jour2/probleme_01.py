@@ -47,4 +47,4 @@ print(f"Le triangle ABC est rectangle : {is_right_triangle}")
 # Calculons  l’aire du quadrilatere ABCD. Affiche le resultat arrondi a 2 decimales.
 print("\nCalculons l'aire du quadrilatere ABCD")
 aire_ABCD = sp.simplify(0.5 * sp.Abs((Zb - Za) * sp.conjugate(Zc - Za) - (Zc - Za) * sp.conjugate(Zb - Za)))
-print(f"L'aire du quadrilatere ABCD est : {aire_ABCD.evalf():.2f} unités carrées")
+print(f"L'aire du quadrilatere ABCD est : {aire_ABCD.evalf():.2f} unités carrées")# Revise le Jour 3
